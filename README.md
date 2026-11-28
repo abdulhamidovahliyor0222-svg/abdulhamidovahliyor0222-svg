@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Ali
+# Hi there 👋 I'm AKHLIYOR
 
 Founder & developer building **ClassPilot** — an AI-powered assistant for university professors.
 
