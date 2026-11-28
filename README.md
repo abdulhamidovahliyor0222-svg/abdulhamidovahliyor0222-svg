@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋 I'm Ali
 
-<!--
-**abdulhamidovahliyor0222-svg/abdulhamidovahliyor0222-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & developer building **ClassPilot** — an AI-powered assistant for university professors.
 
-Here are some ideas to get you started:
+## 🚀 Current Project: ClassPilot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[ClassPilot](https://useclasspilot.com) helps professors manage grades, write feedback with AI, and chat with their own data — all with their own AI keys.
+
+**Stack:** React · TypeScript · Cloudflare Workers · D1 · Hono · Tailwind
+
+## 🛠️ Tech I Work With
+
+- **Frontend:** React, TypeScript, Tailwind CSS, shadcn/ui
+- **Backend:** Cloudflare Workers, Hono, D1 (SQLite)
+- **AI:** OpenAI, Anthropic, Gemini, xAI, OpenRouter (BYO keys)
+- **Tools:** Vite, Playwright, Vitest, Wrangler
+
+## 📫 Contact
+
+- Email: abdulhamidovahliyor0222@gmail.com
+- Website: [useclasspilot.com](https://useclasspilot.com)
