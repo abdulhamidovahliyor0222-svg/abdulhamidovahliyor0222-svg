@@ -38,6 +38,15 @@ Building AI tools for international students and workers in Korea — in their o
 - **Languages:** Uzbek (native) · English (IELTS 7.0) · Korean (TOPIK 3) · Russian
 - **Before building:** graphic design & social media content · English / IELTS teaching
 
+## ◆ GitHub stats
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=abdulhamidovahliyor0222-svg&show_icons=true&hide_border=true&theme=transparent&hide_rank=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdulhamidovahliyor0222-svg&layout=compact&hide_border=true&theme=transparent)
+
+</div>
+
 ---
 
 <div align="center">
